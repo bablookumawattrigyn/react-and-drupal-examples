@@ -66,6 +66,9 @@ def find_video_url(output: Any) -> str:
     if isinstance(output, str):
         return output
 
+    if hasattr(output, "url"):
+        return str(output.url)
+
     if isinstance(output, list):
         for item in output:
             try:
