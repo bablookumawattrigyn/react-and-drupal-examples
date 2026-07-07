@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+pydantic
+pillow
+numpy
+imageio
+imageio-ffmpeg
