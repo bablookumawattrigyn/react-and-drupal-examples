@@ -62,3 +62,11 @@ yarn run start
 ```
 
 You might need to update some configuration to make sure it points to your local Drupal installation.
+
+## Prompt to Video (LangChain)
+
+The _/prompt-to-video_ directory contains a standalone Python project that
+turns a single text prompt into a short narrated video using
+[LangChain](https://python.langchain.com/) for scriptwriting, Pillow/DALL·E
+for scene visuals, gTTS for narration, and MoviePy for final video assembly.
+See `prompt-to-video/README.md` for setup and usage instructions.
