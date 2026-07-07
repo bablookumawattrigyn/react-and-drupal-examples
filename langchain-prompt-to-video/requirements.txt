@@ -1,0 +1,19 @@
+# Core LLM orchestration
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+
+# Config
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# Media generation / assembly
+Pillow>=10.0.0
+moviepy>=1.0.3
+imageio-ffmpeg>=0.4.9
+
+# Optional text-to-speech (used when available; app degrades gracefully otherwise)
+gTTS>=2.5.0
+
+# HTTP (used for optional image download from an image model)
+requests>=2.31.0
